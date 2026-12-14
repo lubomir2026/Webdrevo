@@ -391,7 +391,7 @@ section[id]{scroll-margin-top:110px}.nav{flex-wrap:wrap}.links{gap:18px}.links a
 .work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .work-card{margin:0;border-radius:22px;overflow:hidden}
 .work-card button{border:0;padding:0;background:none;cursor:zoom-in;width:100%;display:block}
-.work-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:22px;transition:transform .4s ease}
+.work-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:22px;transition:transform .4s ease}
 .work-card button:hover img{transform:scale(1.03)}
 .work-card figcaption{margin-top:10px;color:#556057;font-size:15px}
 .work-empty{aspect-ratio:4/3;display:grid;place-items:center;border:1px dashed rgba(154,96,56,.45);background:repeating-radial-gradient(ellipse at 50% 120%,transparent 0 18px,rgba(154,96,56,.07) 19px 20px,transparent 21px 38px),var(--cream)}
