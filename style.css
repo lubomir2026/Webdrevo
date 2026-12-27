@@ -416,3 +416,7 @@ select.field{appearance:none;background-image:linear-gradient(45deg,transparent 
 .service-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
 .service:hover .service-photo img{transform:scale(1.04)}
 .service-photo+h3{margin-top:22px}
+.about-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:64px;padding-top:34px;border-top:1px solid var(--line)}
+.about-points h3{margin:0 0 6px;font:500 28px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:var(--wood-dark)}
+.about-points p{margin:0;font-size:16px;color:#556057}
+@media(max-width:700px){.about-points{grid-template-columns:1fr;margin-top:44px}}
