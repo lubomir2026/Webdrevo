@@ -18,7 +18,7 @@
   <meta property="og:url" content="https://vasenprodrevo.cz/">
   <meta property="og:image" content="https://vasenprodrevo.cz/images/og.jpg">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Vášeň pro dřevo s.r.o.","url":"https://vasenprodrevo.cz/","logo":"https://vasenprodrevo.cz/images/logo-192.png","image":"https://vasenprodrevo.cz/images/og.jpg","telephone":"+420774099608","email":"info@vasenprodrevo.cz","identifier":"29867754","address":{"@type":"PostalAddress","streetAddress":"Antonína Sovy 1229/6","postalCode":"747 05","addressLocality":"Opava","addressCountry":"CZ"},"areaServed":"Opava a Moravskoslezský kraj","sameAs":["https://www.instagram.com/vasenprodrevo/","https://www.facebook.com/Vasenprodrevos.r.o"]}</script>
-  <link rel="stylesheet" href="style.css?v=20261229">
+  <link rel="stylesheet" href="style.css?v=20261229b">
 </head>
 
 <body>
@@ -224,21 +224,31 @@
         </div>
 
         <!--
+          Jak přidat video: nahrajte .mp4 a úvodní snímek .jpg do složky images/prace/ a pod poslední
+          <article class="video-row">…</article> vložte další se stejnou stavbou.
+
           Jak přidat fotku: nahrajte ji do složky images/prace/ (ideálně .webp nebo .jpg, šířka cca 1600 px)
           a místo jednoho <div class="work-card work-empty">…</div> vložte:
 
           <figure class="work-card">
             <button type="button" data-full="images/prace/nazev.jpg"><img src="images/prace/nazev.jpg" loading="lazy" width="1600" height="1200" alt="Popis fotky"></button>
-            <figcaption>Krátký popis zakázky</figcaption>
           </figure>
         -->
-        <div class="work-grid" data-work-grid>
-          <div class="work-card work-video">
-            <video controls playsinline preload="none" poster="images/prace/kuchyn-nahled-1.jpg" width="1920" height="1080" aria-label="Video: rekonstrukce kuchyně od A do Z"><source src="images/prace/kuchyn_web_1.mp4" type="video/mp4"></video>
+        <h3 class="work-heading" id="prace-videa">Videa</h3>
+        <article class="video-row">
+          <video controls playsinline preload="none" poster="images/prace/kuchyn-nahled-2.jpg" width="1920" height="1080" aria-label="Video: rekonstrukce kuchyně od A do Z"><source src="images/prace/kuchyn_web_1.mp4" type="video/mp4"></video>
+          <div>
+            <h4>Rekonstrukce kuchyně od A do Z</h4>
+            <p>Od demontáže staré kuchyně přes obklad a podlahu až po skříňky, pracovní desku a spotřebiče.</p>
           </div>
+        </article>
+
+        <h3 class="work-heading" id="prace-fotky">Fotky</h3>
+        <div class="work-grid" data-work-grid>
           <figure class="work-card">
             <button type="button" data-full="images/prace/psi-bouda.jpg"><img src="images/prace/psi-bouda.jpg" loading="lazy" width="1600" height="1200" alt="Dřevěná přepravka pro psy se dvěma kójemi a mřížovými dvířky"></button>
           </figure>
+          <div class="work-card work-empty" aria-hidden="true"><span>Fotky připravujeme</span></div>
           <div class="work-card work-empty" aria-hidden="true"><span>Fotky připravujeme</span></div>
         </div>
       </div>

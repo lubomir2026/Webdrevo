@@ -420,5 +420,10 @@ select.field{appearance:none;background-image:linear-gradient(45deg,transparent 
 .about-points h3{margin:0 0 6px;font:500 28px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:var(--wood-dark)}
 .about-points p{margin:0;font-size:16px;color:#556057}
 @media(max-width:700px){.about-points{grid-template-columns:1fr;margin-top:44px}}
-.work-video{aspect-ratio:4/3;background:#182018}
-.work-video video{width:100%;height:100%;object-fit:contain;display:block}
+.work-heading{margin:0;padding:28px 0 24px;border-top:1px solid var(--line);font:500 34px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.025em;color:var(--wood-dark)}
+.video-row{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:44px;align-items:center;margin-bottom:56px}
+.video-row+.video-row{margin-top:-20px}
+.video-row video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:22px;background:var(--ink)}
+.video-row h4{margin:0 0 12px;font:500 28px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.video-row p{margin:0;font-size:17px;color:#556057}
+@media(max-width:800px){.video-row{grid-template-columns:1fr;gap:20px;margin-bottom:44px}.video-row+.video-row{margin-top:0}}
