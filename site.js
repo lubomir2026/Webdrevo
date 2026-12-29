@@ -68,6 +68,8 @@
     setStatus('Odesílám poptávku…');
     const data = new FormData(form);
     const payload = Object.fromEntries(['name', 'email', 'phone', 'service', 'message', 'website'].map(k => [k, String(data.get(k) || '')]));
+    // Worker zná jen původní seznam služeb, proto se volba zapisuje i do textu zprávy.
+    if (payload.service) payload.message = `Zájem o: ${payload.service}\n\n${payload.message}`;
     payload.token = token;
     try {
       const response = await fetch(apiBase + '/api/poptavka', {
