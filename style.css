@@ -420,3 +420,5 @@ select.field{appearance:none;background-image:linear-gradient(45deg,transparent 
 .about-points h3{margin:0 0 6px;font:500 28px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:var(--wood-dark)}
 .about-points p{margin:0;font-size:16px;color:#556057}
 @media(max-width:700px){.about-points{grid-template-columns:1fr;margin-top:44px}}
+.work-video{aspect-ratio:4/3;background:#182018}
+.work-video video{width:100%;height:100%;object-fit:contain;display:block}
