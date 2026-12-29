@@ -436,4 +436,3 @@ select.field{appearance:none;background-image:linear-gradient(45deg,transparent 
 .service-grid-6 .service{min-height:300px}
 .service-grid-6 .service svg{opacity:.32;color:var(--wood);right:20px;top:24px;width:96px;height:96px}
 @media(min-width:561px) and (max-width:900px){.service-grid-6{grid-template-columns:repeat(2,1fr)}}
-.video-row .video-note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;color:var(--wood-dark)}
