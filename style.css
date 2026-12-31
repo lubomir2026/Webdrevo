@@ -436,3 +436,11 @@ select.field{appearance:none;background-image:linear-gradient(45deg,transparent 
 .service-grid-6 .service{min-height:300px}
 .service-grid-6 .service svg{opacity:.32;color:var(--wood);right:20px;top:24px;width:96px;height:96px}
 @media(min-width:561px) and (max-width:900px){.service-grid-6{grid-template-columns:repeat(2,1fr)}}
+.why{margin-top:40px;padding-top:34px;border-top:1px solid var(--line)}
+.why h3{margin:0 0 10px;font:500 32px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.025em;color:var(--wood-dark)}
+.why ul{list-style:none;margin:26px 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px 36px}
+.why li strong{display:block;margin-bottom:4px;font-size:18px}
+.why li span{color:#556057;font-size:16px}
+.intro-copy .why-end{margin:0;font:500 24px/1.35 Georgia,"Times New Roman",serif;color:var(--ink)}
+.why-end em{color:var(--wood)}
+@media(max-width:560px){.why ul{grid-template-columns:1fr;gap:18px}.why h3{font-size:28px}}
